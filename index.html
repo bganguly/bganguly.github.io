@@ -4,9 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bikram Ganguly — Engineering Portfolio</title>
+  <meta name="description" content="Full-stack and AI/LLM engineering portfolio — multi-agent orchestration with LangGraph, RAG pipelines, ClickHouse at scale, Spring Boot, React, Next.js. 15 live projects across AWS, GCP, and Azure." />
+  <link rel="canonical" href="https://bganguly.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Bikram Ganguly — Engineering Portfolio" />
+  <meta property="og:description" content="Full-stack and AI/LLM engineering — LangGraph, RAG, ClickHouse, Spring Boot, React, Next.js. 15 live projects across AWS, GCP, and Azure." />
+  <meta property="og:url" content="https://bganguly.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Bikram Ganguly — Engineering Portfolio" />
+  <meta name="twitter:description" content="Full-stack and AI/LLM engineering — LangGraph, RAG, ClickHouse, Spring Boot, React, Next.js. 15 live projects across AWS, GCP, and Azure." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23a78bfa'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Inter,system-ui,sans-serif' font-size='14' font-weight='700'>bg</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script>
@@ -31,57 +41,26 @@
       },
     };
   </script>
-  <style>
-    body { background: #0f0f13; }
-    .glass {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.08);
-      backdrop-filter: blur(12px);
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Bikram Ganguly",
+      "url": "https://bganguly.github.io/",
+      "sameAs": ["https://github.com/bganguly"],
+      "jobTitle": "Full-Stack and AI/LLM Engineer",
+      "description": "Full-stack and AI/LLM engineering — multi-agent orchestration, RAG pipelines, ClickHouse at scale, Spring Boot, React, Next.js across AWS, GCP, and Azure.",
+      "knowsAbout": ["LangGraph", "Multi-Agent Orchestration", "RAG", "pgvector", "React", "Next.js", "Spring Boot", "ClickHouse", "FastAPI", "TypeScript", "Python", "Java 21", "Go", "Rust", "AWS", "GCP", "Azure", "MCP"]
     }
-    .card-hover {
-      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-    }
-    .card-hover:hover {
-      border-color: rgba(139, 92, 246, 0.4);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 32px rgba(139, 92, 246, 0.12);
-    }
-    .gradient-text {
-      background: linear-gradient(135deg, #a78bfa, #818cf8, #38bdf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .chip {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 10px;
-      border-radius: 9999px;
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-    }
-    .modal-backdrop {
-      background: rgba(0,0,0,0.75);
-      backdrop-filter: blur(8px);
-    }
-    ::-webkit-scrollbar { width: 4px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .card-desc {
-      display: -webkit-box;
-      -webkit-line-clamp: 5;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      min-height: calc(5 * 1.625em);
-    }
-  </style>
+  }
+  </script>
 </head>
 <body class="text-zinc-100 font-sans antialiased min-h-screen">
 
   <!-- Nav -->
-  <nav class="fixed top-0 inset-x-0 z-40 border-b border-border" style="background:rgba(15,15,19,0.85);backdrop-filter:blur(16px)">
+  <nav class="fixed top-0 inset-x-0 z-40 border-b border-border nav-glass">
     <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
       <span class="font-semibold text-sm tracking-tight">
         <span class="gradient-text">bg</span><span class="text-zinc-400">·dev</span>
@@ -129,7 +108,9 @@
 
       <!-- RAG + pgvector Demo -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('rag_pgvector')">
+           role="button" tabindex="0" aria-label="RAG + pgvector Demo (Wikipedia) — GCP"
+           onclick="openModal('rag_pgvector')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('rag_pgvector')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -174,7 +155,9 @@
 
       <!-- ClickHouse Dashboard — AWS -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('clickhouse')">
+           role="button" tabindex="0" aria-label="ClickHouse Dashboard (50M rows) — AWS"
+           onclick="openModal('clickhouse')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('clickhouse')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -222,7 +205,9 @@
 
       <!-- EDGAR 10-K Agent -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('edgar_10k_agent')">
+           role="button" tabindex="0" aria-label="EDGAR 10-K Agent — GCP"
+           onclick="openModal('edgar_10k_agent')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('edgar_10k_agent')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -268,7 +253,9 @@
 
       <!-- Multi-Agent Orchestration -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('multi_agent')">
+           role="button" tabindex="0" aria-label="Multi-Agent Orchestration — GCP"
+           onclick="openModal('multi_agent')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('multi_agent')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -314,7 +301,9 @@
 
       <!-- React + Go Dashboard — GCP -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('go_dashboard')">
+           role="button" tabindex="0" aria-label="React + Go (4M rows) — AWS"
+           onclick="openModal('go_dashboard')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('go_dashboard')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -359,7 +348,9 @@
 
       <!-- React + Rust Dashboard — AWS -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('rust_dashboard')">
+           role="button" tabindex="0" aria-label="React + Rust (4M rows) — AWS"
+           onclick="openModal('rust_dashboard')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('rust_dashboard')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -404,7 +395,9 @@
 
       <!-- Card: Angular 19 Dashboard — Azure -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('angular_dashboard')">
+           role="button" tabindex="0" aria-label="Angular 19 + FastAPI (4M rows) — Azure"
+           onclick="openModal('angular_dashboard')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('angular_dashboard')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -451,7 +444,9 @@
 
       <!-- Next.js + Spring Boot Dashboard -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('nextjs_springboot')">
+           role="button" tabindex="0" aria-label="Next.js + Spring Boot (4M rows) — GCP"
+           onclick="openModal('nextjs_springboot')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('nextjs_springboot')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -496,7 +491,9 @@
 
       <!-- Orders Dashboard — GCP -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('orders_dashboard')">
+           role="button" tabindex="0" aria-label="React + Spring Boot (4M rows) — GCP"
+           onclick="openModal('orders_dashboard')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('orders_dashboard')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -551,7 +548,9 @@
 
       <!-- SEC EDGAR RAG Demo -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('sec_edgar_rag')">
+           role="button" tabindex="0" aria-label="SEC EDGAR RAG — AWS"
+           onclick="openModal('sec_edgar_rag')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('sec_edgar_rag')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -593,7 +592,9 @@
 
       <!-- Card: Next.js Dashboard — AWS -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('nextjs_dashboard')">
+           role="button" tabindex="0" aria-label="Next.js + PostgreSQL 16 Dashboard (4M rows) — AWS"
+           onclick="openModal('nextjs_dashboard')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('nextjs_dashboard')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -635,7 +636,9 @@
 
       <!-- NL-to-SQL -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('nl_to_sql')">
+           role="button" tabindex="0" aria-label="NL-to-SQL — Vercel"
+           onclick="openModal('nl_to_sql')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('nl_to_sql')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -679,7 +682,9 @@
 
       <!-- PHI De-identification Pipeline -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('phi_deidentification')">
+           role="button" tabindex="0" aria-label="PHI De-identification — AWS"
+           onclick="openModal('phi_deidentification')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('phi_deidentification')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -721,7 +726,9 @@
 
       <!-- Card: Serverless -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('event_pipeline')">
+           role="button" tabindex="0" aria-label="Event Pipeline — AWS"
+           onclick="openModal('event_pipeline')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('event_pipeline')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -766,7 +773,9 @@
 
       <!-- Card: AWS Fargate -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
-           onclick="openModal('job_runner')">
+           role="button" tabindex="0" aria-label="Job Runner — AWS"
+           onclick="openModal('job_runner')"
+           onkeydown="if(event.key==='Enter'||event.key===' ')openModal('job_runner')"
         <div class="flex items-start justify-between mb-4">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl flex items-center justify-center"
@@ -819,11 +828,11 @@
       <p class="text-xs font-medium text-zinc-500 tracking-widest uppercase">Sample Published Artifacts</p>
       <div class="flex-1 h-px bg-border"></div>
     </div>
-    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3" role="list">
 
       <a href="https://claude.ai/artifact/95ZCkfqqzG5P4eGRxxrn2T" target="_blank" rel="noopener"
          class="group glass rounded-xl overflow-hidden card-hover flex flex-col">
-        <div class="flex items-center justify-center" style="aspect-ratio:3/1;background:linear-gradient(135deg,rgba(34,197,94,0.18),rgba(16,185,129,0.06))">
+        <div class="flex items-center justify-center artifact-banner" style="background:linear-gradient(135deg,rgba(34,197,94,0.18),rgba(16,185,129,0.06))">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="1.4" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>
         </div>
         <div class="px-3 py-1.5 flex flex-col gap-0.5">
@@ -834,7 +843,7 @@
 
       <a href="https://claude.ai/code/artifact/2ea891fb-b5ab-472c-b866-77d920893bda" target="_blank" rel="noopener"
          class="group glass rounded-xl overflow-hidden card-hover flex flex-col">
-        <div class="flex items-center justify-center" style="aspect-ratio:3/1;background:linear-gradient(135deg,rgba(167,114,250,0.18),rgba(99,102,241,0.06))">
+        <div class="flex items-center justify-center artifact-banner" style="background:linear-gradient(135deg,rgba(167,114,250,0.18),rgba(99,102,241,0.06))">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="9.5" y="7" width="4" height="14" rx="1"/><rect x="16" y="3" width="4" height="18" rx="1"/></svg>
         </div>
         <div class="px-3 py-1.5 flex flex-col gap-0.5">
@@ -845,7 +854,7 @@
 
       <a href="https://claude.ai/code/artifact/079e248c-2e53-4b02-ac1c-b4f3356ecb5f" target="_blank" rel="noopener"
          class="group glass rounded-xl overflow-hidden card-hover flex flex-col">
-        <div class="flex items-center justify-center" style="aspect-ratio:3/1;background:linear-gradient(135deg,rgba(6,182,212,0.18),rgba(8,145,178,0.05))">
+        <div class="flex items-center justify-center artifact-banner" style="background:linear-gradient(135deg,rgba(6,182,212,0.18),rgba(8,145,178,0.05))">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"><ellipse cx="12" cy="6" rx="8" ry="2.5"/><path d="M4 6v4c0 1.38 3.58 2.5 8 2.5s8-1.12 8-2.5V6"/><path d="M4 10v4c0 1.38 3.58 2.5 8 2.5s8-1.12 8-2.5v-4"/></svg>
         </div>
         <div class="px-3 py-1.5 flex flex-col gap-0.5">
@@ -856,7 +865,7 @@
 
       <a href="https://claude.ai/code/artifact/68435554-f15d-437c-9cff-db62bf578b1e" target="_blank" rel="noopener"
          class="group glass rounded-xl overflow-hidden card-hover flex flex-col">
-        <div class="flex items-center justify-center" style="aspect-ratio:3/1;background:linear-gradient(135deg,rgba(59,130,246,0.18),rgba(37,99,235,0.05))">
+        <div class="flex items-center justify-center artifact-banner" style="background:linear-gradient(135deg,rgba(59,130,246,0.18),rgba(37,99,235,0.05))">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="1.4" stroke-linecap="round"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h4l2-4 2 8 2-4h2M7 12l5-5M7 12l5 5"/></svg>
         </div>
         <div class="px-3 py-1.5 flex flex-col gap-0.5">
@@ -867,7 +876,7 @@
 
       <a href="https://claude.ai/code/artifact/8be954f5-ede4-4464-a3f1-05abc17ab12b" target="_blank" rel="noopener"
          class="group glass rounded-xl overflow-hidden card-hover flex flex-col">
-        <div class="flex items-center justify-center" style="aspect-ratio:3/1;background:linear-gradient(135deg,rgba(139,92,246,0.18),rgba(59,130,246,0.05))">
+        <div class="flex items-center justify-center artifact-banner" style="background:linear-gradient(135deg,rgba(139,92,246,0.18),rgba(59,130,246,0.05))">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round"><path d="M8 3H5a2 2 0 00-2 2v14a2 2 0 002 2h3M16 3h3a2 2 0 012 2v14a2 2 0 01-2 2h-3M12 3v18"/></svg>
         </div>
         <div class="px-3 py-1.5 flex flex-col gap-0.5">
@@ -898,8 +907,7 @@
        onclick="closeModalOnBackdrop(event)">
     <div class="modal-backdrop absolute inset-0 animate-fade-in"></div>
     <div id="modal-content"
-         class="relative w-full max-w-3xl rounded-2xl animate-slide-up overflow-hidden"
-         style="background:#16161d;border:1px solid rgba(255,255,255,0.1);max-height:90vh;overflow-y:auto">
+         class="relative w-full max-w-3xl rounded-2xl animate-slide-up overflow-hidden modal-panel"
       <!-- Modal filled by JS -->
     </div>
   </div>

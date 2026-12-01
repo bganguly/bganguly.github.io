@@ -369,7 +369,7 @@
         <p class="text-sm text-zinc-400 leading-relaxed mb-5 card-desc">
           Same 4M-order analytics problem as the Spring Boot card — reimplemented with a Go 1.23 backend (Gin + pgx).
           Sub-second full-text search via GIN trigram index, millisecond chart queries from pre-aggregated tables.
-          Two App Runner services deployed via AWS CodeBuild → ECR — no IaC framework; ~$5/month at idle.
+          Two App Runner services deployed via AWS CodeBuild → ECR — no IaC framework.
         </p>
         <div class="flex flex-wrap gap-2">
           <span class="chip bg-blue-500/10 text-blue-400 border border-blue-500/20">React 19 · Vite 6</span>
@@ -414,7 +414,7 @@
         <p class="text-sm text-zinc-400 leading-relaxed mb-5 card-desc">
           Same 4M-order analytics problem as the Go card — reimplemented with a Rust backend (Actix-web 4 + sqlx + tokio).
           Identical API surface, same Neon Postgres read models, in-process aggregates cache via Arc&lt;RwLock&gt;.
-          Two App Runner services deployed via AWS CodeBuild → ECR — scales to zero; ~$0/month at idle.
+          Two App Runner services deployed via AWS CodeBuild → ECR — scales to zero.
         </p>
         <div class="flex flex-wrap gap-2">
           <span class="chip bg-blue-500/10 text-blue-400 border border-blue-500/20">React 19 · Vite 6</span>
@@ -553,7 +553,7 @@
         <p class="text-sm text-zinc-400 leading-relaxed mb-5 card-desc">
           Production-grade analytics dashboard over millions of orders — sub-second full-text search via GIN trigram index,
           millisecond chart queries from pre-aggregated Cloud SQL tables. Deployed as two independent services
-          as two Cloud Run services with Pulumi TypeScript IaC — ~$1-2/month at demo traffic, 30s deploys via gcloud run deploy.
+          as two Cloud Run services with Pulumi TypeScript IaC — 30s deploys via gcloud run deploy.
         </p>
         <div class="flex flex-wrap gap-2">
           <span class="chip bg-blue-500/10 text-blue-400 border border-blue-500/20">React 19.2 · Vite 6.4</span>

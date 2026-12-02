@@ -573,6 +573,49 @@
     <p class="text-xs font-medium text-zinc-500 tracking-widest uppercase mb-8">Available on Demand</p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
 
+      <!-- BMS IoT Dashboard — AWS -->
+      <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
+           onclick="openModal('bms_iot_dashboard')">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center"
+                 style="background:linear-gradient(135deg,#f59e0b22,#d9770622);border:1px solid rgba(245,158,11,0.3)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h2 class="font-semibold text-zinc-100">BMS IoT Dashboard — AWS</h2>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mt-1">
+                <span class="flex items-center gap-1 text-[11px] font-medium text-amber-400"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>IoT Core · Timestream</span>
+                <span class="text-zinc-700 text-[10px]">·</span>
+                <span class="flex items-center gap-1 text-[11px] font-medium text-amber-400"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>CDK TypeScript</span>
+                <span class="text-zinc-700 text-[10px]">·</span>
+                <span class="flex items-center gap-1 text-[11px] font-medium text-emerald-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Bedrock · MCP · Kiro</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://github.com/bganguly/bms-iot-dashboard" target="_blank"
+             onclick="event.stopPropagation()"
+             class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-medium text-zinc-300 hover:text-white transition-colors"
+             style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+        <p class="text-[13px] text-zinc-400 leading-relaxed mb-4">Real-time 8-zone sensor simulation via AWS IoT Core (MQTT from Lambda). Step Functions loops every 3 s; IoT Rule fans out to DynamoDB + Timestream. DynamoDB Streams → SNS/SQS alerts. API Gateway WebSocket pushes live readings. NL queries via Amazon Bedrock (Claude). Python MCP server + Kiro specs.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-amber-300" style="background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.2)">IoT Core</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-amber-300" style="background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.2)">Timestream</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-amber-300" style="background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.2)">DynamoDB Streams</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-amber-300" style="background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.2)">Step Functions</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-emerald-300" style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2)">CDK TypeScript</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-emerald-300" style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2)">Bedrock Claude</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-sky-300" style="background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.2)">Python MCP</span>
+          <span class="px-2 py-0.5 rounded-md text-[11px] font-medium text-sky-300" style="background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.2)">Kiro specs</span>
+        </div>
+      </div>
+
       <!-- SEC EDGAR RAG Demo -->
       <div class="glass rounded-2xl p-6 card-hover cursor-pointer group"
            onclick="openModal('sec_edgar_rag')">

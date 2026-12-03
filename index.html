@@ -492,6 +492,8 @@
                 <span class="flex items-center gap-1 text-[11px] font-medium text-sky-400"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>Next.js 16.3 · App Router · RSC</span>
                 <span class="text-zinc-700 text-[10px]">·</span>
                 <span class="flex items-center gap-1 text-[11px] font-medium text-emerald-400"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Spring Boot 4.1 · Neon</span>
+                <span class="text-zinc-700 text-[10px]">·</span>
+                <span class="flex items-center gap-1 text-[11px] font-medium text-orange-400"><span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span>Cloud Run (FE + BE)</span>
               </div>
             </div>
           </div>
@@ -538,7 +540,7 @@
                   <span class="text-zinc-700 text-[10px]">·</span>
                   <span class="flex items-center gap-1 text-[11px] font-medium text-violet-400"><span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span>Pulumi IaC · PostgreSQL 16</span>
                   <span class="text-zinc-700 text-[10px]">·</span>
-                  <span class="flex items-center gap-1 text-[11px] font-medium text-orange-400"><span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span><span id="deploy-target-card-label">GCP · Cloud Run</span></span>
+                  <span class="flex items-center gap-1 text-[11px] font-medium text-orange-400"><span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span><span id="deploy-target-card-label">Cloud Run (FE) · GKE (BE)</span></span>
               </div>
             </div>
           </div>
@@ -552,16 +554,16 @@
         </div>
         <p class="text-sm text-zinc-400 leading-relaxed mb-5 card-desc">
           Production-grade analytics dashboard over millions of orders — sub-second full-text search via GIN trigram index,
-          millisecond chart queries from pre-aggregated Cloud SQL tables. Deployed as two independent services
-          as two Cloud Run services with Pulumi TypeScript IaC — 30s deploys via gcloud run deploy.
+          millisecond chart queries from pre-aggregated Cloud SQL tables. React SPA on Cloud Run proxying /api/* via
+          Nginx BFF to a Spring Boot REST API on GKE, all infra in Pulumi TypeScript.
         </p>
         <div class="flex flex-wrap gap-2">
           <span class="chip bg-blue-500/10 text-blue-400 border border-blue-500/20">React 19.2 · Vite 6.4</span>
           <span class="chip bg-slate-500/10 text-slate-400 border border-slate-500/20">TypeScript 5.9</span>
           <span class="chip bg-violet-500/10 text-violet-400 border border-violet-500/20">Recharts 3.9</span>
           <span class="chip bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Spring Boot 4.1 · Java 21</span>
-          <span class="chip bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">PostgreSQL 16</span>
-          <span class="chip bg-orange-500/10 text-orange-400 border border-orange-500/20">Pulumi IaC · GCP</span>
+          <span class="chip bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">Neon PostgreSQL</span>
+          <span class="chip bg-orange-500/10 text-orange-400 border border-orange-500/20">GKE · Cloud Run · Pulumi</span>
         </div>
       </div>
 

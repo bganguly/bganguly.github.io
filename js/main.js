@@ -330,7 +330,7 @@
         backend: {
           label: 'API + IaC',          color: 'emerald',
           title: 'Lambda · CDK TypeScript · Bedrock · MCP · Kiro',
-          chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server', 'Kiro specs'],
+          chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server'],
           liveLabel: 'View Repo',
           remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
           githubUrl: GH + '/bms-iot-dashboard',

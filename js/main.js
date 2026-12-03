@@ -308,8 +308,8 @@
         githubUrl: GH,
       },
       bms_iot_dashboard: {
-        title: 'BMS IoT Dashboard — AWS',        subtitle: 'AWS IoT Core · Amazon Timestream · DynamoDB Streams · Step Functions · Bedrock · CDK TypeScript',
-        description: 'Real-time Building Management System: a UI button starts a Step Functions Express Workflow that loops every 3 seconds, publishing MQTT to AWS IoT Core via IotDataPlaneClient — no local broker. An IoT Rule routes each message to an ingest Lambda that writes DynamoDB and Timestream in parallel, then pushes live readings to all browser tabs over API Gateway WebSocket. DynamoDB Streams trigger a second Lambda that fans out alerts via SNS → SQS. Natural language sensor queries answered by Claude on Amazon Bedrock. Full IaC in CDK TypeScript; a Python MCP stdio server exposes zone readings and alerts as tools; Kiro specs in .kiro/ demonstrate agentic AI tooling.',
+        title: 'BMS IoT Dashboard — AWS',        subtitle: 'AWS IoT Core · Timestream · Step Functions · Bedrock · CDK TypeScript',
+        description: 'Step Functions Express Workflow publishes MQTT to AWS IoT Core every 3 s; an ingest Lambda writes DynamoDB + Timestream in parallel and pushes live readings to browsers over API Gateway WebSocket. DynamoDB Streams fan out SNS → SQS alerts. Bedrock Claude handles natural-language sensor queries. Full IaC in CDK TypeScript; Python MCP server exposes zone readings and alerts as tools.',
         accentClass: 'text-amber-400',
         cloud: {
           label: 'Cloud Provider',
@@ -635,11 +635,7 @@
       const cl = document.getElementById('modal-cloud');
       if (!cl) return;
       const p = projects[_mk];
-      if (_mt === 'local') {
-        cl.innerHTML = `<div style="border-radius:12px;padding:14px 16px;background:rgba(100,116,139,0.08);border:1px solid rgba(100,116,139,0.2)"><p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#64748b;margin-bottom:4px">Local</p><p style="font-size:0.8rem;color:#94a3b8">All services run on your machine — no cloud account needed.</p></div>`;
-      } else {
-        cl.innerHTML = p.cloud ? cloudPanelHtml(p.cloud) : '';
-      }
+      cl.innerHTML = '';
     }
 
     function switchModalTier(tier) {

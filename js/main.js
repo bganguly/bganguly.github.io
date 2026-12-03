@@ -322,7 +322,7 @@
         frontend: {
           label: 'App',          color: 'amber',
           title: 'React 19 · TypeScript · Vite · WebSocket',
-          chips: ['React 19', 'TypeScript', 'Vite', 'Recharts', 'WebSocket live feed'],
+          chips: ['React 19', 'TypeScript', 'Vite', 'Recharts'],
           liveLabel: 'Open App',
           requestAccessOnly: true,
           githubUrl: GH + '/bms-iot-dashboard',
@@ -330,7 +330,7 @@
         backend: {
           label: 'API + IaC',          color: 'emerald',
           title: 'Lambda · CDK TypeScript · Bedrock · MCP · Kiro',
-          chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server', 'Kiro specs'],
+          chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server'],
           liveLabel: 'View Repo',
           remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
           githubUrl: GH + '/bms-iot-dashboard',

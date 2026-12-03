@@ -317,6 +317,7 @@
           title: 'AWS · IoT Core · Timestream · CDK',
           chips: ['IoT Core', 'Timestream', 'DynamoDB Streams', 'Step Functions', 'SNS/SQS', 'API GW WS', 'CDK TypeScript'],
           liveLabel: 'Open Live App',
+          remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
         },
         frontend: {
           label: 'App',          color: 'amber',
@@ -331,6 +332,7 @@
           title: 'Lambda · CDK TypeScript · Bedrock · MCP · Kiro',
           chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server', 'Kiro specs'],
           liveLabel: 'View Repo',
+          remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
           githubUrl: GH + '/bms-iot-dashboard',
         },
         githubUrl: GH + '/bms-iot-dashboard',

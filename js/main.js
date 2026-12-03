@@ -294,7 +294,7 @@
           title: 'Spring Boot 4.1 · Java 21',
           chips: ['Spring Boot 4.1', 'Java 21', 'Flyway 12.4', 'REST API'],
           liveLabel: 'API Explorer',          localUrl: 'http://localhost:3006/api-explorer',
-          remoteUrl: 'https://dash-react-frontend-77y7e2wykq-uc.a.run.app/api-explorer',
+          remoteUrl: 'https://react-dashboard.cascadestaffinggroup.com/api-explorer',
           githubUrl: GH + '/springboot-dashboard-backend',
         },
         frontend: {
@@ -302,7 +302,7 @@
           title: 'React 19.2 + Vite 6.4',
           chips: ['React 19.2', 'TypeScript 5.9', 'Vite 6.4', 'Recharts 3.9'],
           liveLabel: 'Open App',          localUrl: 'http://localhost:3006',
-          remoteUrl: 'https://dash-react-frontend-77y7e2wykq-uc.a.run.app',
+          remoteUrl: 'https://react-dashboard.cascadestaffinggroup.com',
           githubUrl: GH + '/dashboard-frontend',
         },
         githubUrl: GH,

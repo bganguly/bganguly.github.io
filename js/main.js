@@ -74,7 +74,7 @@
         backend: {
           label: 'API',          color: 'emerald',
           title: 'FastAPI · LangChain · pgvector · Redis',
-          chips: ['FastAPI', 'LangChain', 'pgvector', 'OpenAI embeddings', 'Redis', 'Docker'],
+          chips: ['FastAPI', 'LangChain', 'pgvector', 'OpenAI embeddings', 'Redis'],
           localUrl: 'http://localhost:8001/docs',
           liveLabel: 'API Explorer',
           remoteUrl: 'https://frontend-sigma-ten-30.vercel.app/api-explorer.html',
@@ -105,7 +105,7 @@
         frontend: {
           label: 'App',          color: 'indigo',
           title: 'Next.js 16.2 · TypeScript 5.9 · Recharts',
-          chips: ['Next.js 16.2', 'React 19', 'TypeScript 5.9', 'Tailwind CSS v4', 'Recharts', 'SSE'],
+          chips: ['Next.js 16.2', 'React 19', 'TypeScript 5.9', 'Tailwind CSS v4', 'Recharts'],
           liveLabel: 'Open App',
           remoteUrl: 'https://d1n8zhx1j8oymk.cloudfront.net',
           healthPath: '/api/ch-warmup',
@@ -130,7 +130,7 @@
         backend: {
           label: 'API',          color: 'emerald',
           title: 'FastAPI · agent loop · EDGAR tools · Eval',
-          chips: ['FastAPI', 'Agent Loop', 'Tool Use', 'SEC EDGAR API', 'Anthropic', 'Eval harness'],
+          chips: ['FastAPI', 'Agent Loop', 'Tool Use', 'SEC EDGAR API', 'Anthropic'],
           localUrl: 'http://localhost:5173/api-explorer.html',
           liveLabel: 'API Explorer',
           remoteUrl: 'https://edgar-frontend-77y7e2wykq-uc.a.run.app/api-explorer',
@@ -154,7 +154,7 @@
         backend: {
           label: 'API',          color: 'emerald',
           title: 'FastAPI · LangGraph · MCP server',
-          chips: ['FastAPI', 'LangGraph', 'MCP server', 'Wikipedia', 'DuckDuckGo', 'Anthropic'],
+          chips: ['FastAPI', 'LangGraph', 'MCP server', 'DuckDuckGo', 'Anthropic'],
           localUrl: 'http://localhost:8002/docs',
           liveLabel: 'API Explorer',
           requestAccessOnly: true,
@@ -237,7 +237,7 @@
         frontend: {
           label: 'Frontend',          color: 'blue',
           title: 'Angular 19.0 · Bootstrap 5.3 · Chart.js 4.4',
-          chips: ['Angular 19', 'TypeScript 5.6', 'Bootstrap 5.3', 'ng-bootstrap', 'Chart.js 4.4', 'ng2-charts', 'NX', 'Storybook 8.4'],
+          chips: ['Angular 19', 'TypeScript 5.6', 'Bootstrap 5.3', 'Chart.js 4.4', 'ng2-charts'],
           liveLabel: 'Open App',
           localUrl: 'http://localhost:4200',
           remoteUrl: 'https://salmon-wave-01f721c0f.6.azurestaticapps.net',
@@ -270,7 +270,7 @@
         frontend: {
           label: 'Frontend',          color: 'sky',
           title: 'Next.js 16.3 · App Router · Server Components',
-          chips: ['Next.js 16.3', 'App Router', 'RSC', 'TypeScript 5.9', 'Recharts', 'Tailwind'],
+          chips: ['Next.js 16.3', 'App Router', 'RSC', 'TypeScript 5.9', 'Recharts'],
           liveLabel: 'Open App',          localUrl: 'http://localhost:3001',
           remoteUrl: 'https://dash-nextjs-full-frontend-77y7e2wykq-uc.a.run.app/',
           githubUrl: GH + '/dashboard-nextjs',
@@ -315,7 +315,7 @@
           label: 'Cloud Provider',
           color: 'aws',
           title: 'AWS · IoT Core · Timestream · CDK',
-          chips: ['IoT Core', 'Timestream', 'DynamoDB Streams', 'Step Functions', 'SNS/SQS', 'API GW WS', 'CDK TypeScript'],
+          chips: ['IoT Core', 'Timestream', 'Step Functions', 'SNS/SQS', 'CDK TypeScript'],
           liveLabel: 'Open Live App',
           remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
         },
@@ -351,7 +351,7 @@
         frontend: {
           label: 'App',          color: 'teal',
           title: 'Next.js 15 · Vercel AI SDK · Token SSE',
-          chips: ['Next.js 15', 'React 19', 'Vercel AI SDK', 'streamText', 'TypeScript 5.7', 'Tailwind'],
+          chips: ['Next.js 15', 'React 19', 'Vercel AI SDK', 'streamText', 'TypeScript 5.7'],
           localUrl: 'http://localhost:3011',
           liveLabel: 'Open App',
           requestAccessOnly: true,
@@ -360,7 +360,7 @@
         backend: {
           label: 'API',          color: 'emerald',
           title: 'FastAPI · LangChain · pgvector · Mangum',
-          chips: ['FastAPI 0.115', 'LangChain', 'pgvector', 'OpenAI embeddings', 'Mangum', 'SEC EDGAR API'],
+          chips: ['FastAPI 0.115', 'LangChain', 'pgvector', 'OpenAI embeddings', 'SEC EDGAR API'],
           localUrl: 'http://localhost:8002/docs',
           liveLabel: 'API Explorer',
           requestAccessOnly: true,
@@ -405,7 +405,7 @@
         frontend: {
           label: 'App',          color: 'violet',
           title: 'React 19 · Vite · DuckDB-WASM',
-          chips: ['React 19', 'Vite', 'DuckDB-WASM', 'Anthropic', 'OpenAI', 'Parquet'],
+          chips: ['React 19', 'Vite', 'DuckDB-WASM', 'Anthropic', 'OpenAI'],
           liveLabel: 'Open App',
           remoteUrl: 'https://natural-language-to-llm-query-comparison.vercel.app/nl-to-sql/',
           localUrl: 'http://localhost:5173/nl-to-sql/',

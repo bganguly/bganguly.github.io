@@ -256,7 +256,7 @@
       },
       nextjs_springboot: {
         title: 'Next.js + Spring Boot (4M rows) — GCP',
-        subtitle: 'Next.js 16.3 App Router · Server Components · Spring Boot 4.1 · Neon PostgreSQL',
+        subtitle: 'FE + BE on Cloud Run · Next.js 16.3 App Router · Server Components · Spring Boot 4.1 · Neon PostgreSQL',
         description: 'Next.js App Router frontend consuming the same Spring Boot REST API as the GCP Orders Dashboard — demonstrating Next.js as a frontend framework in a split-service architecture rather than a full-stack monolith. The initial /api/aggregates call is a Server Component fetch: the page arrives pre-populated with the chart, no client-side spinner. Filters, search, and keyset-cursor pagination stay as Client Components. API calls are proxied through next.config.ts rewrites so the frontend never hardcodes the backend host.',
         accentClass: 'text-sky-400',
         backend: {
@@ -279,14 +279,14 @@
       },
       orders_dashboard: {
         title: 'React + Spring Boot (4M rows) — GCP',
-        subtitle: 'millions of orders · sub-second search · serverless autoscaling',
-        description: 'Two independent GCP Cloud Run services — a Vite/React 19.2 SPA proxying /api/* to a Spring Boot 4.1 REST API via Nginx BFF. Schema migrations in Flyway 12, secrets in GCP Secret Manager, all infra declared in Pulumi TypeScript.',
+        subtitle: 'FE on Cloud Run · BE on GKE · millions of orders · sub-second search',
+        description: 'React 19.2 SPA on Cloud Run proxying /api/* via Nginx BFF to a Spring Boot 4.1 REST API on GKE. Schema migrations in Flyway 12, secrets in GCP Secret Manager, all infra declared in Pulumi TypeScript.',
         accentClass: 'text-violet-400',
         cloud: {
           label: 'Cloud Provider',
           color: 'gcp',
-          title: 'GCP · Cloud Run',
-          chips: ['Cloud Run', 'GCE Postgres VM', 'Secret Manager', 'Artifact Registry', 'Pulumi IaC'],
+          title: 'GCP · Cloud Run (FE) · GKE (BE)',
+          chips: ['Cloud Run', 'GKE', 'Neon PostgreSQL', 'Secret Manager', 'Artifact Registry', 'Pulumi IaC'],
           liveLabel: 'Open Live App',
         },
         backend: {

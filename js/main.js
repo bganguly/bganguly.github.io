@@ -332,7 +332,7 @@
           title: 'Lambda · CDK TypeScript · Bedrock · MCP · Kiro',
           chips: ['CDK TypeScript', 'Lambda (8 handlers)', 'Bedrock Claude', 'Python MCP server'],
           liveLabel: 'API Explorer',
-          remoteUrl: 'https://bganguly.github.io/bms-iot-dashboard/api-explorer.html',
+          remoteUrl: 'https://bms-iot-dashboard.gangulybikramjit.workers.dev/api-explorer.html',
           githubUrl: GH + '/bms-iot-dashboard',
         },
         githubUrl: GH + '/bms-iot-dashboard',

@@ -317,7 +317,7 @@
           title: 'AWS · IoT Core · Timestream · CDK',
           chips: ['IoT Core', 'Timestream', 'Step Functions', 'SNS/SQS', 'CDK TypeScript'],
           liveLabel: 'Open Live App',
-          remoteUrl: 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com',
+          remoteUrl: 'https://dpbp7594w8.execute-api.us-east-1.amazonaws.com',
         },
         frontend: {
           label: 'App',          color: 'amber',

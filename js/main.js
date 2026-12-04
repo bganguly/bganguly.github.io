@@ -324,7 +324,7 @@
           title: 'React 19 · TypeScript · Vite · WebSocket',
           chips: ['React 19', 'TypeScript', 'Vite', 'Recharts', 'WebSocket live feed'],
           liveLabel: 'Open App',
-          remoteUrl: 'https://bms-iot-dashboard.pages.dev',
+          remoteUrl: 'https://bms-iot-dashboard.gangulybikramjit.workers.dev',
           githubUrl: GH + '/bms-iot-dashboard',
         },
         backend: {

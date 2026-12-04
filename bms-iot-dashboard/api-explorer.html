@@ -115,11 +115,21 @@
       </p>
 
       <div class="flex items-center gap-3 flex-wrap">
-        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono" style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.2);color:#fcd34d">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse inline-block"></span>
-          live · API Gateway · us-east-1
+        <div id="status-badge" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono" style="background:rgba(100,116,139,0.08);border:1px solid rgba(100,116,139,0.2);color:#94a3b8">
+          <span class="w-1.5 h-1.5 rounded-full bg-slate-500 inline-block"></span>
+          <span id="status-text">checking…</span>
         </div>
         <span class="font-mono text-[11px] text-zinc-600">Base URL: 7ckdx4fw0e.execute-api.us-east-1.amazonaws.com</span>
+      </div>
+
+      <!-- Stack-offline banner (hidden until probe fails) -->
+      <div id="stack-offline-banner" class="hidden mt-5 rounded-xl px-5 py-4" style="background:rgba(99,102,241,0.06);border:1px solid rgba(99,102,241,0.25)">
+        <p class="text-sm font-semibold text-indigo-300 mb-1">Stack appears to be offline</p>
+        <p class="text-xs text-zinc-500 leading-relaxed">
+          The API Gateway is not reachable — the AWS infrastructure is likely torn down.
+          Run <code style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:1px 7px;font-size:0.72rem;color:#c4b5fd">./deploy.sh</code>
+          from the repo root to redeploy (~15 min). DynamoDB data persists between deploys.
+        </p>
       </div>
     </div>
     <div style="border-bottom:1px solid rgba(255,255,255,0.06)" class="max-w-5xl mx-auto"></div>
@@ -287,6 +297,41 @@
   <script>
     const BASE = 'https://7ckdx4fw0e.execute-api.us-east-1.amazonaws.com';
 
+    // ── Stack health probe ────────────────────────────────────────────────
+    (function probe() {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 6000);
+      fetch(BASE + '/alerts?hours=1', { signal: ctrl.signal })
+        .then(r => {
+          clearTimeout(timer);
+          const badge = document.getElementById('status-badge');
+          const text  = document.getElementById('status-text');
+          if (r.ok) {
+            badge.style.background = 'rgba(245,158,11,0.08)';
+            badge.style.border     = '1px solid rgba(245,158,11,0.2)';
+            badge.style.color      = '#fcd34d';
+            badge.querySelector('span').style.background = '#fbbf24';
+            badge.querySelector('span').classList.add('animate-pulse');
+            text.textContent = 'live · API Gateway · us-east-1';
+          } else {
+            setOffline();
+          }
+        })
+        .catch(() => { clearTimeout(timer); setOffline(); });
+    })();
+
+    function setOffline() {
+      const badge = document.getElementById('status-badge');
+      const text  = document.getElementById('status-text');
+      badge.style.background = 'rgba(99,102,241,0.08)';
+      badge.style.border     = '1px solid rgba(99,102,241,0.25)';
+      badge.style.color      = '#a5b4fc';
+      badge.querySelector('span').style.background = '#818cf8';
+      text.textContent = 'offline · stack not deployed';
+      document.getElementById('stack-offline-banner').classList.remove('hidden');
+    }
+    // ─────────────────────────────────────────────────────────────────────
+
     function toggleCard(id) {
       const body = document.getElementById('body-' + id);
       const chevron = document.getElementById('chevron-' + id);
@@ -324,7 +369,12 @@
         }
         el.innerHTML = renderFn(json, ms);
       } catch (e) {
-        el.innerHTML = errorHtml(`Network error: ${e.message}`);
+        const offline = e.name === 'AbortError' || e.message === 'Failed to fetch' || e.message.includes('NetworkError');
+        const msg = offline
+          ? 'Stack offline — API Gateway not reachable. Run <code style="background:rgba(255,255,255,0.06);padding:0 5px;border-radius:3px">./deploy.sh</code> to bring it back.'
+          : `Network error: ${e.message}`;
+        el.innerHTML = errorHtml(msg);
+        setOffline();
       }
     }
 
